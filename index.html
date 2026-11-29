@@ -1,35 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geetika's Profile</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geetika | PhD Scholar, IIIT-Delhi</title>
+  <meta name="description" content="Geetika, PhD scholar at IIIT-Delhi working on optimization for machine learning and federated learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Geetika</h1>
-        <p>PhD Scholar at Distributed Computing Learning Lab (DCLL), IIIT-D</p>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section>
-            <h2>Welcome</h2>
-            <p>Welcome to my personal website! Here you can find information about my research, projects, and more.</p>
-            <img src="images/profile pic.jpg" alt="Geetika's Photo" class="profile-photo">
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2024 Geetika</p>
-    </footer>
+
+<div class="topbar"><nav>
+  <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a>
+  <a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a>
+</nav></div>
+
+<header class="hero" id="about">
+  <div class="hero-inner">
+    <img src="images/profile%20pic.jpg" alt="Photo of Geetika">
+    <div>
+      <h1>Geetika</h1>
+      <div class="role">PhD Scholar · Distributed Computing &amp; Learning Lab, IIIT-Delhi</div>
+      <!-- EDIT: write this in your own words -->
+      <p>I work on optimization for machine learning, with a focus on federated and distributed learning. I am advised by Dr. Bapi Chatterjee and supported by the IBM PhD Fellowship and the DST-INSPIRE Fellowship.</p>
+      <div class="links">
+        <a href="mailto:geetikai@iiitd.ac.in">Email</a>
+        <a href="cv.pdf">CV</a>
+        <a href="https://github.com/Geetika-10">GitHub</a>
+        <a href="https://www.linkedin.com/in/geetika-185b0a157/">LinkedIn</a>
+        <!-- <a href="https://scholar.google.com/...">Google Scholar</a> -->
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>Research Interests</h2>
+    <p>My research studies the convergence and design of optimization algorithms for modern machine learning: line search in federated settings, minimax estimation under client heterogeneity, and sharpness-aware variants of orthogonalized momentum methods such as Muon.</p>
+    <div class="interests">
+      <span>Optimization for ML</span><span>Federated Learning</span><span>Distributed Learning</span><span>Minimax Optimization</span><span>Fixed Point Theory</span>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">Dec 2026</span><span>Presenting a poster at the <b>OPT 2026 Workshop, NeurIPS 2026</b>.</span></li>
+      <li><span class="date">2026</span><span>Paper accepted at <b>IEEE DSAA 2026</b>.</span></li>
+      <li><span class="date">Jun 2026</span><span>Gave a student spotlight talk at the Summer School on Mathematical Aspects of Data Science, NUS Singapore.</span></li>
+      <li><span class="date">2025</span><span>Awarded the <b>IBM PhD Fellowship</b>.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="card">
+      <div class="pub-title">Line Search in Federated Learning: Local Descent, Global Extrapolation</div>
+      <div class="authors"><b>Geetika</b>, Bapi Chatterjee</div>
+      <div class="venue"><span class="tag acc">OPT @ NeurIPS 2026</span>Full version under review at AAAI 2027 · <a href="https://arxiv.org/abs/2408.17145v2">arXiv</a></div>
+    </div>
+    <div class="card">
+      <div class="pub-title">Convergence of Gradient-based Optimization: An LLM-enabled Refinement Approach</div>
+      <div class="authors">Varun Gambhir, Somshekar M, Deeksha Joshi, <b>Geetika</b>, Surendra Kumar, Upasana Ghoshal, Bapi Chatterjee</div>
+      <div class="venue"><span class="tag acc">IEEE DSAA 2026</span>Short presentation</div>
+    </div>
+    <div class="card">
+      <div class="pub-title">Sharpness-aware Orthogonalized Momentum Algorithms</div>
+      <div class="authors"><b>Geetika</b>, Shivani Singh Chauhan, Gauranshi Gupta, Anant Jain, Kaushik Kalyanaraman, Bapi Chatterjee</div>
+      <div class="venue"><span class="tag pre">Preprint</span><a href="https://arxiv.org/abs/2610.32465">arXiv</a></div>
+    </div>
+    <div class="card">
+      <div class="pub-title">Federated Deep Generalized Method of Moments: Local Minimax Estimation under Client Heterogeneity</div>
+      <div class="authors"><b>Geetika</b>, Somya Tyagi, Arnav Shukla, Avi Sharma, Gauranshi Gupta, Bapi Chatterjee</div>
+      <div class="venue"><span class="tag pre">Preprint</span><a href="https://arxiv.org/abs/2505.21012">arXiv</a></div>
+    </div>
+    <div class="card">
+      <div class="pub-title">Gradient Matching Meets Muon: Efficient Online Minibatch Selection for Language Models</div>
+      <div class="authors">Prateek Chanda, Riddhankur Sarkar, <b>Geetika</b>, Shivani Singh Chauhan, Bapi Chatterjee, Ganesh Ramakrishnan</div>
+      <div class="venue"><span class="tag pre">In preparation</span></div>
+    </div>
+  </section>
+
+  <section id="talks">
+    <h2>Talks &amp; Posters</h2>
+    <ul class="plain">
+      <li><span class="date">Dec 2026</span><span><b>Poster</b>, OPT 2026 Workshop, NeurIPS 2026</span></li>
+      <li><span class="date">Jun 2026</span><span><b>Spotlight talk</b>, Summer School on Mathematical Aspects of Data Science, IMS, NUS Singapore</span></li>
+      <li><span class="date">Jan 2025</span><span><b>Poster</b>, exSPLORe 2025, Ashoka University</span></li>
+      <li><span class="date">May 2022</span><span><b>Talk</b>, International Conference on Dynamical Systems and Numerical Methods, Jamia Millia Islamia</span></li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>Teaching Assistant at IIIT-Delhi for Stochastic Processes &amp; Applications (2025), Discrete Mathematics (2023, 2024) and Linear Optimization (2024). Dean's List Best TA, 2023–24.</p>
+  </section>
+
+  <section id="awards">
+    <h2>Awards &amp; Fellowships</h2>
+    <ul class="plain">
+      <li><span class="date">2025</span><span>IBM PhD Fellowship</span></li>
+      <li><span class="date">2023</span><span>DST-INSPIRE Fellowship</span></li>
+      <li><span class="date">2024</span><span>Dean's List – Best Teaching Assistant, IIIT-Delhi</span></li>
+      <li><span class="date">2022</span><span>University Topper, M.Sc. Mathematics with Computer Science, Jamia Millia Islamia</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© 2026 Geetika · IIIT-Delhi, New Delhi</footer>
 </body>
 </html>
-
